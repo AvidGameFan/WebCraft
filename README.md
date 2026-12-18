@@ -4,7 +4,7 @@ WebCraft is a visual website authoring application built with Rust.
 
 ## Getting started
 
-1. Open the [Releases page](https://github.com/AvidGameFan/WebCraft/releases)
+1. Open the [Releases page](https://github.com/pizzaparty9/WebCraft/releases)
    and download the ZIP for your computer, if one is available:
    - **Windows ARM64:** `WebCraft-<version>-aarch64-pc-windows-msvc.zip`
    - **Windows x64:** `WebCraft-<version>-x86_64-pc-windows-msvc.zip`
